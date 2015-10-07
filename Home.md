@@ -5,9 +5,9 @@ The Connections Hub plugin enables a "connection" post type that is designed to 
 The Connections Hub plugin requires the [Admin Page Library](https://github.com/atrus1701/admin-page-library)
 
 ## Installation
-1. Download the [Admin Page Library](https://github.com/atrus1701/admin-page-library) plugin files
+1. Download the [Admin Page Library files](https://github.com/atrus1701/admin-page-library/archive/master.zip) 
 2. Upload the contents of the "admin-page-library-master" folder (apl.php, apl directory) to the WordPress mu-plugins folder
-3. Download the Connections Spoke files and rename the folder from "connections-spoke-master" to "connections-spoke"
+3. Download the [Connections Spoke files](https://github.com/clas-web/connections-spoke/archive/master.zip) and rename the folder from "connections-spoke-master" to "connections-spoke"
 4. Upload the "connections-spoke" folder to the WordPress plugins folder.
 
 ### Network Activation
