@@ -16,7 +16,7 @@ Network activate the Connections Spoke plugin when you have a large number of sp
 Activate the Connections Spoke plugin on the individual spoke sites that you want to connect to a hub site.
 
 ## Connections Options
-The Connections Spoke plugin sets up a Connections Options admin page.  This page has settings for specifying which post to use for hub synchronization and specifying contact information
+The Connections Spoke plugin sets up a Connections Options admin page.  This page has settings for specifying which post or page to use for hub synchronization and specifying contact information
 
 ## Contact Information Widget
 The Connections Spoke Contact Information widget uses the contact information specified in the Connections Options admin page.  Changes made to the contact information in the widget are automatically updated in the admin page and vice versa.  The widget can then be added to a widget area on the spoke site.
