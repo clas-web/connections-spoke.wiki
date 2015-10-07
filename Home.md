@@ -2,7 +2,7 @@ The WordPress Connections Spoke plugin is designed to work with sites that aggre
 
 The Connections Hub plugin enables a "connection" post type that is designed to connect with sites that have the Connections Spoke plugin enabled and synchronize whatever content the spoke site has specified.
 
-The Connections Hub plugin requires the [Admin Page Library](https://github.com/atrus1701/admin-page-library)
+Both the Connections Spoke and Connections Hub plugins requires the [Admin Page Library](https://github.com/atrus1701/admin-page-library)
 
 ## Installation
 1. Download the [Admin Page Library files](https://github.com/atrus1701/admin-page-library/archive/master.zip) 
